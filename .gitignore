@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env*
+BRIEF.md
+REVIEW.md
+REVIEW*.png
+screenshots/
+test-results/
+playwright-report/
+*.log
+.vercel

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-350 -300 700 600" fill="none" stroke="#8dbaca" opacity=".7">
+<defs>
+<pattern id="p" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#88c0d4" stroke="none"/></pattern>
+<path id="s" d="M0 -22Q2 -1 16 0Q2 1 0 22Q-2 1 -16 0Q-2 -1 0 -22Z" fill="#ffe896" stroke="none"/>
+</defs>
+<rect x="-350" y="-300" width="700" height="600" fill="url(#p)" opacity=".4"/>
+<circle r="228"/><circle r="233"/><circle r="244" stroke-dasharray="1 10" stroke-width="6"/><circle r="284" opacity=".35"/>
+<path d="M-300 0H300M-300 160 300 -160M-300 -160 300 160" opacity=".5"/>
+<use href="#s" x="204" y="-110"/><use href="#s" x="-204" y="110"/><use href="#s" transform="translate(-238 -177) scale(.6)"/><use href="#s" transform="translate(236 157) scale(.6)"/>
+</svg>

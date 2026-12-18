@@ -1,0 +1,6 @@
+*.md
+*.cjs
+*.test.mjs
+tests/
+screenshots/
+.env*

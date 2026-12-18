@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which printing? · Intake study for TCGSCARDSSHOP</title>
+<meta name="description" content="Cover a set symbol, compare two sample offers and test which inventory update should be held. An independent browser demo by Abdallah Safi.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="assets/sunwake-sun.jpg" as="image">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></symbol>
+<symbol id="i-stock" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5v11l-10 5-10-5zM2 7l10 5 10-5M12 12v10M7 4.5l10 5v4"/></symbol>
+<symbol id="i-test" viewBox="0 0 24 24"><path d="M8 2h8m-6 0v8L4 20q-.5 2 2 2h12q2.5 0 2-2l-6-10V2M8 14h8"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M4 16v5h16v-5M12 16V3m-6 6 6-6 6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M4 16v5h16v-5M12 3v13m-6-6 6 6 6-6"/></symbol>
+<symbol id="i-move" viewBox="0 0 24 24"><path d="m7 7 5-5 5 5M7 17l5 5 5-5M12 2v20"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5H7m12 0v12"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-16 20 0-10 16-20 0Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="i-sun" viewBox="-45 -45 90 90"><path d="M-7-22 0-43 7-22M-7 22 0 43 7 22M22-7 43 0 22 7M-22-7-43 0-22 7M11-20 30-30 20-11M-11-20-30-30-20-11M11 20 30 30 20 11M-11 20-30 30-20 11" fill="currentColor" stroke="none"/><circle r="14" stroke-width="9"/></symbol>
+<symbol id="i-moon" viewBox="-45 -45 90 90"><path d="M29 22A38 38 0 1 1 -9 -37A33 33 0 0 0 29 22M16-34Q18-15 31-14Q18-13 16 6Q14-13 1-14Q14-15 16-34" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<header>
+<div class="header-inner">
+<img class="brand" alt="TCGSCARDSSHOP" src="assets/badge.png">
+<span class="study">Independent demo</span>
+<nav aria-label="Tools">
+<button disabled data-needs-samples id="qa"><svg><use href="#i-test"/></svg>QA tests</button>
+<button id="inventory"><svg><use href="#i-stock"/></svg>Inventory<span id="badge" hidden></span></button>
+<button id="motion" aria-label="Pause motion" title="Pause motion"><svg><use href="#i-pause"/></svg></button>
+</nav>
+</div>
+</header>
+<main>
+<section id="intro" aria-label="Raw card valuation">
+<h1>One name.<br>Checking offers…</h1>
+<p><a href="https://tcgscardsshop.com/sell-your-cards" target="_blank" rel="noopener noreferrer">Raw card rule<svg><use href="#i-external"/></svg></a> “50% of current market value for the exact card, printing, language, finish and condition.”</p>
+</section>
+<section id="scanner" aria-label="Card photo scanner">
+<div class="mat">
+<div class="index" id="index">Sample 1 / 4</div>
+<div class="target">
+<div class="holder">
+<div class="card"><canvas id="image" width="720" height="1008" role="img" aria-label="Sample card"></canvas><div class="foil"></div><div class="beam"></div></div>
+<div class="cover"></div>
+<div id="grip" role="slider" tabindex="0" aria-label="Visible card height" aria-orientation="vertical" aria-valuemin="65" aria-valuemax="100" aria-valuenow="86" title="Drag up to cover the set symbol or down to reveal it"><span><svg><use href="#i-move"/></svg>Drag</span></div>
+</div></div>
+<button disabled data-needs-samples id="prev" class="switch" aria-label="Previous sample"><svg><use href="#i-prev"/></svg></button>
+<button disabled data-needs-samples id="next" class="switch" aria-label="Next sample"><svg><use href="#i-next"/></svg></button>
+<div class="sources"><a id="download" download href="assets/sunwake-sun.jpg"><svg><use href="#i-down"/></svg>Save sample</a><button disabled data-needs-samples id="upload"><svg><use href="#i-up"/></svg>Try an image</button></div>
+</div>
+</section>
+<section id="result" aria-label="Recognition and inventory">
+<div id="status" role="status">Reading the sample…</div>
+<div id="choices"></div>
+<div id="actions"></div>
+<p class="note">Fictional cards &amp; prices in CAD · English, standard, near mint</p>
+</section>
+</main>
+<footer><span>By Abdallah Safi</span><button id="method">How it works <svg><use href="#i-next"/></svg></button></footer>
+<dialog aria-labelledby="title"><div class="modal"><button id="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button><h2 id="title"></h2><div id="content"></div></div></dialog>
+<noscript>This local image comparison requires JavaScript.</noscript>
+</body>
+</html>
